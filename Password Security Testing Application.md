@@ -8,15 +8,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/NQynmzYmqv2nEccST">
+<a href="https://share.google/1mHKDlxar6xL4I6UA">
   <img src="https://img.shields.io/badge/🚀_TRY_CHECKER-A855F7?style=for-the-badge&logo=shieldsdotio&logoColor=white&labelColor=7E22CE" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/NQynmzYmqv2nEccST">
+<a href="https://share.google/1mHKDlxar6xL4I6UA">
   <img src="https://img.shields.io/badge/📥_GET_SOURCE-6B21A8?style=for-the-badge&logo=github&logoColor=white&labelColor=4C1D95" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/NQynmzYmqv2nEccST">
+<a href="https://share.google/1mHKDlxar6xL4I6UA">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-D8B4FE?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=C084FC" height="50"/>
 </a>
 
@@ -221,7 +221,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<a href="https://share.google/NQynmzYmqv2nEccST">
+<a href="https://share.google/1mHKDlxar6xL4I6UA">
   <img src="https://img.shields.io/badge/⬇️_TRY_PASSWORD_CHECKER-A855F7?style=for-the-badge&logo=shieldsdotio&logoColor=white&labelColor=7E22CE" height="55"/>
 </a>
 
